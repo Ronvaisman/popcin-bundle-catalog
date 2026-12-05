@@ -43,6 +43,14 @@
       "backdrop": "/nsfVr4QbbunUrHINN9N7JdVAMTf.jpg"
     },
     {
+      "id": 871,
+      "kind": "movie",
+      "name": "Planet of the Apes",
+      "releaseDate": "1968-02-07",
+      "poster": "/2r9iKnlSYEk4daQadsXfcjHfIjQ.jpg",
+      "backdrop": "/5t6ImiTApy90YJ2QgYOCkjeav58.jpg"
+    },
+    {
       "id": 1891,
       "kind": "movie",
       "name": "The Empire Strikes Back",
@@ -575,7 +583,33 @@
       "id": "alien-saga"
     },
     {
-      "id": "planet-of-the-apes-caesar"
+      "id": "planet-of-the-apes-caesar",
+      "collectionID": 173710,
+      "autoCollection": true,
+      "orders": [
+        {
+          "id": "release",
+          "explanation": "Follow the modern continuity from Caesar’s first film through the latest sequel.",
+          "entries": [
+            {
+              "title": "tmdb:mv:61791"
+            },
+            {
+              "title": "tmdb:mv:119450"
+            },
+            {
+              "title": "tmdb:mv:281338"
+            },
+            {
+              "title": "tmdb:mv:653346"
+            },
+            {
+              "title": "tmdb:mv:871",
+              "optionalReason": "See the original film and the ideas that inspired a separate continuity."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "toy-story",

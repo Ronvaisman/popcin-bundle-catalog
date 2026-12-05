@@ -16,7 +16,7 @@ class CatalogPublisherTests(unittest.TestCase):
                 "id": item["id"], "name": item["name"],
                 "release_date": item.get("releaseDate"), "status": "Released"
             }
-        for collection in [531241, 87096, 10194]:
+        for collection in [531241, 87096, 10194, 173710]:
             upstream[f"collection/{collection}"] = {"id": collection, "parts": []}
         upcoming = {"id": 900001, "name": "Toy Story Example", "media_type": "movie",
                     "release_date": "2027-06-01", "status": "In Production",

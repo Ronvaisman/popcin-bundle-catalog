@@ -378,6 +378,16 @@
       "seasonCount": 8
     },
     {
+      "id": 67178,
+      "kind": "tv",
+      "summary": "Former Marine Frank Castle uncovers the conspiracy behind his family’s murder.",
+      "name": "Marvel's The Punisher",
+      "releaseDate": "2017-11-17",
+      "poster": "/tM6xqRKXoloH9UchaJEyyRE9O1w.jpg",
+      "backdrop": "/jBGjbSDRxOEudW9rmQbWDzJUKq9.jpg",
+      "seasonCount": 2
+    },
+    {
       "id": 67198,
       "kind": "tv",
       "name": "Star Trek: Discovery",
@@ -394,15 +404,6 @@
       "poster": "/peNC0eyc3TQJa6x4TdKcBPNP4t0.jpg",
       "backdrop": "/ynSOcgDLZfdLCZfRSYZGiTgYJVo.jpg",
       "seasonCount": 5
-    },
-    {
-      "id": 74682,
-      "kind": "tv",
-      "name": "I Am Not a Robot",
-      "releaseDate": "2017-12-06",
-      "poster": "/2l1KTliFU7SjNT1OpTojbvjEnZe.jpg",
-      "backdrop": "/vKpIUPTiUX0pOdh0N813nHvNczg.jpg",
-      "seasonCount": 1
     },
     {
       "id": 82856,
@@ -562,7 +563,7 @@
               "title": "tmdb:mv:634649"
             },
             {
-              "title": "tmdb:tv:74682",
+              "title": "tmdb:tv:67178",
               "optionalReason": "Get to know Frank Castle before Brand New Day.",
               "seasonNote": "Season 1 introduces Frank and his approach to vigilante justice."
             },

@@ -19,4 +19,5 @@ Run `python3 refresh.py --check` before merging. The **Bundle catalog** workflow
 - [Andor](https://www.starwars.com/news/andor-is-here) and [The Mandalorian and Grogu](https://www.starwars.com/films/star-wars-the-mandalorian-and-grogu)
 - [El Camino](https://www.sonypictures.com/movies/elcaminoabreakingbadmovie) and [Better Call Saul](https://www.netflix.com/title/80021955/)
 - [Avengers: Doomsday](https://movies.disney.com/avengers-doomsday) and [Loki](https://thewaltdisneycompany.com/news/loki-premiere-disney-marvel-studios/)
+- [The Punisher](https://www.disneyplus.com/browse/entity-bbe154ae-af21-49dd-8129-90077e61c991) and [Frank Castle in Spider-Man: Brand New Day](https://www.netflix.com/tudum/articles/jon-bernthal-movies-series)
 - [TMDB collection metadata](https://developer.themoviedb.org/reference/collection-details)

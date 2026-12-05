@@ -1,0 +1,892 @@
+{
+  "schemaVersion": 1,
+  "media": [
+    {
+      "id": 11,
+      "kind": "movie",
+      "name": "Star Wars: A New Hope",
+      "releaseDate": "1977-05-25",
+      "poster": "/fai0rspsNeJCS69wHNjOdWxcI7P.jpg",
+      "backdrop": "/zqkmTXzjkAgXmEWLRsY4UpTWCeo.jpg",
+      "nameOverride": "Star Wars: A New Hope"
+    },
+    {
+      "id": 348,
+      "kind": "movie",
+      "name": "Alien",
+      "releaseDate": "1979-05-25",
+      "poster": "/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg",
+      "backdrop": "/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg"
+    },
+    {
+      "id": 679,
+      "kind": "movie",
+      "name": "Aliens",
+      "releaseDate": "1986-07-18",
+      "poster": "/r1x5JGpyqZU8PYhbs4UcrO1Xb6x.jpg",
+      "backdrop": "/4kix6fAblJIH6eMs0Ku2loyZJXK.jpg"
+    },
+    {
+      "id": 862,
+      "kind": "movie",
+      "name": "Toy Story",
+      "releaseDate": "1995-11-22",
+      "poster": "/uXDfjJbdP4ijW5hWSBrPrlKpxab.jpg",
+      "backdrop": "/8AqWECiUHnz1Crj69uB9vhiK9Le.jpg"
+    },
+    {
+      "id": 863,
+      "kind": "movie",
+      "name": "Toy Story 2",
+      "releaseDate": "1999-10-30",
+      "poster": "/4rbcp3ng8n1MKHjpeqW0L7Fnpzz.jpg",
+      "backdrop": "/nsfVr4QbbunUrHINN9N7JdVAMTf.jpg"
+    },
+    {
+      "id": 1891,
+      "kind": "movie",
+      "name": "The Empire Strikes Back",
+      "releaseDate": "1980-05-20",
+      "poster": "/nNAeTmF4CtdSgMDplXTDPOpYzsX.jpg",
+      "backdrop": "/k9pshruhCpJAdH9RaGJO6jaWQ4X.jpg"
+    },
+    {
+      "id": 1892,
+      "kind": "movie",
+      "name": "Return of the Jedi",
+      "releaseDate": "1983-05-25",
+      "poster": "/jQYlydvHm3kUix1f8prMucrplhm.jpg",
+      "backdrop": "/ziECpBRIyclmBNaFSWlvCfsKbMD.jpg"
+    },
+    {
+      "id": 1893,
+      "kind": "movie",
+      "name": "Star Wars: Episode I - The Phantom Menace",
+      "releaseDate": "1999-05-19",
+      "poster": "/6wkfovpn7Eq8dYNKaG5PY3q2oq6.jpg",
+      "backdrop": "/3TeGmKJfkik1D1rIoqGb1aR4k9c.jpg"
+    },
+    {
+      "id": 1894,
+      "kind": "movie",
+      "name": "Star Wars: Episode II - Attack of the Clones",
+      "releaseDate": "2002-05-15",
+      "poster": "/oZNPzxqM2s5DyVWab09NTQScDQt.jpg",
+      "backdrop": "/cxvr2IOTwHcQa3EqMoQ8RHCkqBG.jpg"
+    },
+    {
+      "id": 1895,
+      "kind": "movie",
+      "name": "Star Wars: Episode III - Revenge of the Sith",
+      "releaseDate": "2005-05-17",
+      "poster": "/xfSAoBEm9MNBjmlNcDYLvLSMlnq.jpg",
+      "backdrop": "/5vDuLrjJXFS9PTF7Q1xzobmYKR9.jpg"
+    },
+    {
+      "id": 8077,
+      "kind": "movie",
+      "name": "Alien³",
+      "releaseDate": "1992-05-22",
+      "poster": "/xh5wI0UoW7DfS1IyLy3d2CgrCEP.jpg",
+      "backdrop": "/mqmQWkg8djY2G7v2xTmW9csE3K.jpg"
+    },
+    {
+      "id": 8078,
+      "kind": "movie",
+      "name": "Alien Resurrection",
+      "releaseDate": "1997-11-12",
+      "poster": "/ivgE8yreRjesjApjbe1svgwpHHD.jpg",
+      "backdrop": "/dNuNqjLVfapuv0bZG55R06TQD4Z.jpg"
+    },
+    {
+      "id": 10193,
+      "kind": "movie",
+      "name": "Toy Story 3",
+      "releaseDate": "2010-06-16",
+      "poster": "/AbbXspMOwdvwWZgVN0nabZq03Ec.jpg",
+      "backdrop": "/wE5JGzujfvDPMIfFjJyrhXFjZLc.jpg"
+    },
+    {
+      "id": 19995,
+      "kind": "movie",
+      "name": "Avatar",
+      "releaseDate": "2009-12-16",
+      "poster": "/gKY6q7SjCkAU6FqvqWybDYgUKIF.jpg",
+      "backdrop": "/vL5LR6WdxWPjLPFRLe133jXWsh5.jpg"
+    },
+    {
+      "id": 24428,
+      "kind": "movie",
+      "name": "The Avengers",
+      "releaseDate": "2012-04-25",
+      "poster": "/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg",
+      "backdrop": "/9BBTo63ANSmhC4e6r62OJFuK2GL.jpg"
+    },
+    {
+      "id": 61791,
+      "kind": "movie",
+      "name": "Rise of the Planet of the Apes",
+      "releaseDate": "2011-08-03",
+      "poster": "/oqA45qMyyo1TtrnVEBKxqmTPhbN.jpg",
+      "backdrop": "/6cCF0KMUO2QmrVsQFujkQduREXX.jpg"
+    },
+    {
+      "id": 70981,
+      "kind": "movie",
+      "name": "Prometheus",
+      "releaseDate": "2012-05-30",
+      "poster": "/twTmUKjBBOs9y9ifsKpWbcGOQIz.jpg",
+      "backdrop": "/6xGxoirKbAq3LIdwHWT4MjqJzxV.jpg"
+    },
+    {
+      "id": 76600,
+      "kind": "movie",
+      "name": "Avatar: The Way of Water",
+      "releaseDate": "2022-12-14",
+      "poster": "/t6HIqrRAclMCA60NsSmeqe9RmNV.jpg",
+      "backdrop": "/8rpDcsfLJypbO6vREc0547VKqEv.jpg"
+    },
+    {
+      "id": 83533,
+      "kind": "movie",
+      "name": "Avatar: Fire and Ash",
+      "releaseDate": "2025-12-17",
+      "poster": "/bRBeSHfGHwkEpImlhxPmOcUsaeg.jpg",
+      "backdrop": "/u8DU5fkLoM5tTRukzPC31oGPxaQ.jpg"
+    },
+    {
+      "id": 99861,
+      "kind": "movie",
+      "name": "Avengers: Age of Ultron",
+      "releaseDate": "2015-04-22",
+      "poster": "/4ssDuvEDkSArWEdyBl2X5EHvYKU.jpg",
+      "backdrop": "/kIBK5SKwgqIIuRKhhWrJn3XkbPq.jpg"
+    },
+    {
+      "id": 119450,
+      "kind": "movie",
+      "name": "Dawn of the Planet of the Apes",
+      "releaseDate": "2014-07-08",
+      "poster": "/mSmAc9G25fhOHH45SLEeagR0qi7.jpg",
+      "backdrop": "/3SozaNPOYUadcmTPgndDibMyDNC.jpg"
+    },
+    {
+      "id": 126889,
+      "kind": "movie",
+      "name": "Alien: Covenant",
+      "releaseDate": "2017-05-09",
+      "poster": "/zecMELPbU5YMQpC81Z8ImaaXuf9.jpg",
+      "backdrop": "/agdo4KNe15yYQWyieUITpp4hppC.jpg"
+    },
+    {
+      "id": 140607,
+      "kind": "movie",
+      "name": "Star Wars: The Force Awakens",
+      "releaseDate": "2015-12-15",
+      "poster": "/wqnLdwVXoBjKibFRR5U3y0aDUhs.jpg",
+      "backdrop": "/8BTsTfln4jlQrLXUBquXJ0ASQy9.jpg"
+    },
+    {
+      "id": 181808,
+      "kind": "movie",
+      "name": "Star Wars: The Last Jedi",
+      "releaseDate": "2017-12-13",
+      "poster": "/kOVEVeg59E0wsnXmF9nrh6OmWII.jpg",
+      "backdrop": "/5Iw7zQTHVRBOYpA0V6z0yypOPZh.jpg"
+    },
+    {
+      "id": 181812,
+      "kind": "movie",
+      "name": "Star Wars: The Rise of Skywalker",
+      "releaseDate": "2019-12-18",
+      "poster": "/db32LaOibwEliAmSL2jjDF6oDdj.jpg",
+      "backdrop": "/auJKGst3vXpJozHZh4nMFs0xWIU.jpg"
+    },
+    {
+      "id": 281338,
+      "kind": "movie",
+      "name": "War for the Planet of the Apes",
+      "releaseDate": "2017-07-11",
+      "poster": "/3vYhLLxrTtZLysXtIWktmd57Snv.jpg",
+      "backdrop": "/ulMscezy9YX0bhknvJbZoUgQxO5.jpg"
+    },
+    {
+      "id": 299534,
+      "kind": "movie",
+      "name": "Avengers: Endgame",
+      "releaseDate": "2019-04-24",
+      "poster": "/jtDv3lCnST0fZRvdYFwR5CVwK2x.jpg",
+      "backdrop": "/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg"
+    },
+    {
+      "id": 299536,
+      "kind": "movie",
+      "name": "Avengers: Infinity War",
+      "releaseDate": "2018-04-25",
+      "poster": "/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
+      "backdrop": "/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg"
+    },
+    {
+      "id": 301528,
+      "kind": "movie",
+      "name": "Toy Story 4",
+      "releaseDate": "2019-06-19",
+      "poster": "/w9kR8qbmQ01HwnvK4alvnQ2ca0L.jpg",
+      "backdrop": "/q62bpQ67qaXY0u6b2wFEnQYIbPd.jpg"
+    },
+    {
+      "id": 315635,
+      "kind": "movie",
+      "name": "Spider-Man: Homecoming",
+      "releaseDate": "2017-07-05",
+      "poster": "/c24sv2weTHPsmDa7jEMN0m2P3RT.jpg",
+      "backdrop": "/fn4n6uOYcB6Uh89nbNPoU2w80RV.jpg"
+    },
+    {
+      "id": 330459,
+      "kind": "movie",
+      "name": "Rogue One: A Star Wars Story",
+      "releaseDate": "2016-12-14",
+      "poster": "/1zoZ0e2q34FUnT7xuEnGazBFrbL.jpg",
+      "backdrop": "/6t8ES1d12OzWyCGxBeDYLHoaDrT.jpg"
+    },
+    {
+      "id": 429617,
+      "kind": "movie",
+      "name": "Spider-Man: Far From Home",
+      "releaseDate": "2019-06-28",
+      "poster": "/4q2NNj4S5dG2RLF9CpXsej7yXl.jpg",
+      "backdrop": "/vamhMTvh9m9zFHDoR0v1nRtf6T4.jpg"
+    },
+    {
+      "id": 559969,
+      "kind": "movie",
+      "name": "El Camino: A Breaking Bad Movie",
+      "releaseDate": "2019-10-11",
+      "poster": "/ePXuKdXZuJx8hHMNr2yM4jY2L7Z.jpg",
+      "backdrop": "/uLXK1LQM28XovWHPao3ViTeggXA.jpg"
+    },
+    {
+      "id": 634649,
+      "kind": "movie",
+      "name": "Spider-Man: No Way Home",
+      "releaseDate": "2021-12-15",
+      "poster": "/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg",
+      "backdrop": "/iQFcwSGbZXMkeyKrxbPnwnRo5fl.jpg"
+    },
+    {
+      "id": 653346,
+      "kind": "movie",
+      "name": "Kingdom of the Planet of the Apes",
+      "releaseDate": "2024-05-08",
+      "poster": "/gKkl37BQuKTanygYQG1pyYgLVgf.jpg",
+      "backdrop": "/fqv8v6AycXKsivp1T5yKtLbGXce.jpg"
+    },
+    {
+      "id": 945961,
+      "kind": "movie",
+      "name": "Alien: Romulus",
+      "releaseDate": "2024-08-13",
+      "poster": "/2uSWRTtCG336nuBiG8jOTEUKSy8.jpg",
+      "backdrop": "/iYqSQaWDttQIQzsxg9xHyg0bttG.jpg"
+    },
+    {
+      "id": 969681,
+      "kind": "movie",
+      "name": "Spider-Man: Brand New Day",
+      "releaseDate": "2026-07-29",
+      "poster": "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+      "backdrop": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg"
+    },
+    {
+      "id": 1003596,
+      "kind": "movie",
+      "name": "Avengers: Doomsday",
+      "releaseDate": "2026-12-18",
+      "poster": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+      "backdrop": "/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+      "summary": "Heroes from across the multiverse face a threat that brings their worlds together.",
+      "releaseDateOverride": "2026-12-18"
+    },
+    {
+      "id": 1084244,
+      "kind": "movie",
+      "name": "Toy Story 5",
+      "releaseDate": "2026-06-17",
+      "poster": "/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
+      "backdrop": "/qjTqY5coNiz6sVtPng40IzltsoN.jpg"
+    },
+    {
+      "id": 1228710,
+      "kind": "movie",
+      "name": "The Mandalorian and Grogu",
+      "releaseDate": "2026-05-20",
+      "poster": "/uwMKWjcNID0D9jjplsjkQS2OrB4.jpg",
+      "backdrop": "/ysLlsAxwgNSxBWHCgTKJrmjxpRQ.jpg"
+    },
+    {
+      "id": 253,
+      "kind": "tv",
+      "name": "Star Trek",
+      "releaseDate": "1966-09-08",
+      "poster": "/f2wbC7fxiOJqzTb6HPr4N6bsjLF.jpg",
+      "backdrop": "/ywK4VrR7vL56mDGXDLMtFypwqA8.jpg",
+      "seasonCount": 3
+    },
+    {
+      "id": 1396,
+      "kind": "tv",
+      "name": "Breaking Bad",
+      "releaseDate": "2008-01-20",
+      "poster": "/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg",
+      "backdrop": "/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg",
+      "seasonCount": 5
+    },
+    {
+      "id": 1402,
+      "kind": "tv",
+      "name": "The Walking Dead",
+      "releaseDate": "2010-10-31",
+      "poster": "/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg",
+      "backdrop": "/rAOjnEFTuNysY7bot8zonhImGMh.jpg",
+      "seasonCount": 11
+    },
+    {
+      "id": 60059,
+      "kind": "tv",
+      "name": "Better Call Saul",
+      "releaseDate": "2015-02-08",
+      "poster": "/fC2HDm5t0kHl7mTm7jxMR31b7by.jpg",
+      "backdrop": "/rfxryDIv8huejujg4JueDJx8zCz.jpg",
+      "seasonCount": 6
+    },
+    {
+      "id": 62286,
+      "kind": "tv",
+      "name": "Fear the Walking Dead",
+      "releaseDate": "2015-08-23",
+      "poster": "/eKt4ELpQZUKGZCKIDobEbwHwk3I.jpg",
+      "backdrop": "/92B6765nyQkIW8yLWt3pNcS6Cip.jpg",
+      "seasonCount": 8
+    },
+    {
+      "id": 67198,
+      "kind": "tv",
+      "name": "Star Trek: Discovery",
+      "releaseDate": "2017-09-24",
+      "poster": "/xwpOHgym48Ftz7fbJq5te5xoiwu.jpg",
+      "backdrop": "/ePr0k72sypMpZYubz6w34dcW68Y.jpg",
+      "seasonCount": 5
+    },
+    {
+      "id": 73586,
+      "kind": "tv",
+      "name": "Yellowstone",
+      "releaseDate": "2018-06-20",
+      "poster": "/peNC0eyc3TQJa6x4TdKcBPNP4t0.jpg",
+      "backdrop": "/ynSOcgDLZfdLCZfRSYZGiTgYJVo.jpg",
+      "seasonCount": 5
+    },
+    {
+      "id": 74682,
+      "kind": "tv",
+      "name": "I Am Not a Robot",
+      "releaseDate": "2017-12-06",
+      "poster": "/2l1KTliFU7SjNT1OpTojbvjEnZe.jpg",
+      "backdrop": "/vKpIUPTiUX0pOdh0N813nHvNczg.jpg",
+      "seasonCount": 1
+    },
+    {
+      "id": 82856,
+      "kind": "tv",
+      "name": "The Mandalorian",
+      "releaseDate": "2019-11-12",
+      "poster": "/sWgBv7LV2PRoQgkxwlibdGXKz1S.jpg",
+      "backdrop": "/9zcbqSxdsRMZWHYtyCd1nXPr2xq.jpg",
+      "seasonCount": 3
+    },
+    {
+      "id": 83867,
+      "kind": "tv",
+      "name": "Andor",
+      "releaseDate": "2022-09-21",
+      "poster": "/khZqmwHQicTYoS7Flreb9EddFZC.jpg",
+      "backdrop": "/ajztm40qDPqMONaSJhQ2PaNe2Xd.jpg",
+      "seasonCount": 2,
+      "summary": "Cassian Andor is drawn into the rebellion against the Galactic Empire."
+    },
+    {
+      "id": 84958,
+      "kind": "tv",
+      "name": "Loki",
+      "releaseDate": "2021-06-09",
+      "poster": "/kEl2t3OhXc3Zb9FBh1AuYzRTgZp.jpg",
+      "backdrop": "/q3jHCb4dMfYF6ojikKuHd6LscxC.jpg",
+      "seasonCount": 2,
+      "summary": "A Loki variant is recruited by the Time Variance Authority to track a fugitive across branching realities."
+    },
+    {
+      "id": 94305,
+      "kind": "tv",
+      "name": "The Walking Dead: World Beyond",
+      "releaseDate": "2020-10-04",
+      "poster": "/6HanIV2hTLE2w7A5bI1KJb3bTL7.jpg",
+      "backdrop": "/vlxHVv236ehbde3qXc5R1ewAn4B.jpg",
+      "seasonCount": 2
+    },
+    {
+      "id": 103516,
+      "kind": "tv",
+      "name": "Star Trek: Strange New Worlds",
+      "releaseDate": "2022-05-05",
+      "poster": "/97TTJuqiSMfU0DuXx1B4NG5QNP7.jpg",
+      "backdrop": "/fZJs6xgU9dqIg9phIXjZAZOInzy.jpg",
+      "seasonCount": 5
+    },
+    {
+      "id": 114461,
+      "kind": "tv",
+      "name": "Ahsoka",
+      "releaseDate": "2023-08-22",
+      "poster": "/eiJeWeCAEZAmRppnXHiTWDcCd3Q.jpg",
+      "backdrop": "/31GIcUUcdQPRkVtmdqgQWJMhXj1.jpg",
+      "seasonCount": 2
+    },
+    {
+      "id": 115036,
+      "kind": "tv",
+      "name": "The Book of Boba Fett",
+      "releaseDate": "2021-12-29",
+      "poster": "/gNbdjDi1HamTCrfvM9JeA94bNi2.jpg",
+      "backdrop": "/sjx6zjQI2dLGtEL0HGWsnq6UyLU.jpg",
+      "seasonCount": 1
+    },
+    {
+      "id": 118357,
+      "kind": "tv",
+      "name": "1883",
+      "releaseDate": "2021-12-19",
+      "poster": "/waLbm384SQDwLTCn6ttPqQS5kfV.jpg",
+      "backdrop": "/uQUHCqxHsG9blvtCoL7vluMG9Jp.jpg",
+      "seasonCount": 1
+    },
+    {
+      "id": 136248,
+      "kind": "tv",
+      "name": "Tales of the Walking Dead",
+      "releaseDate": "2022-08-14",
+      "poster": "/zRMUHvTgQ79zteQafNI46Nd9XFm.jpg",
+      "backdrop": "/uFU4ItwbxHnFHxntb76ASnZbWTN.jpg",
+      "seasonCount": 1
+    },
+    {
+      "id": 157744,
+      "kind": "tv",
+      "name": "1923",
+      "releaseDate": "2022-12-18",
+      "poster": "/zgZRJZvZn5cpsWAB0zMUdad3iZd.jpg",
+      "backdrop": "/vIioWssbxRtEkIzgj8r0pCWYkYM.jpg",
+      "seasonCount": 2
+    },
+    {
+      "id": 194583,
+      "kind": "tv",
+      "name": "The Walking Dead: Dead City",
+      "releaseDate": "2023-06-18",
+      "poster": "/wq3vuQzQgbS83zX3malAFWMsSwX.jpg",
+      "backdrop": "/vV5LKWmuysEe5wsuZJGbdiL5XJ2.jpg",
+      "seasonCount": 3
+    },
+    {
+      "id": 206586,
+      "kind": "tv",
+      "name": "The Walking Dead: The Ones Who Live",
+      "releaseDate": "2024-02-25",
+      "poster": "/ywbacot78IuNhGW4uVZPxxxVTkm.jpg",
+      "backdrop": "/5PCKxpFcCTDFT3b1olJGPaAIM9e.jpg",
+      "seasonCount": 1
+    },
+    {
+      "id": 211684,
+      "kind": "tv",
+      "name": "The Walking Dead: Daryl Dixon",
+      "releaseDate": "2023-09-10",
+      "poster": "/sP5QdW9FN18XWcA4ROz3MPAQBTx.jpg",
+      "backdrop": "/hXRAKps7stKEcRZzub7YPHFTJkK.jpg",
+      "seasonCount": 4
+    },
+    {
+      "id": 290856,
+      "kind": "tv",
+      "name": "Marshals",
+      "releaseDate": "2026-03-01",
+      "poster": "/zV1MRb6eqx6Uj3NSXquZFfz75pa.jpg",
+      "backdrop": "/yGJGwt7DdIWTUXuahLfhcH1gi7G.jpg",
+      "seasonCount": 2
+    },
+    {
+      "id": 299167,
+      "kind": "tv",
+      "name": "Dutton Ranch",
+      "releaseDate": "2026-05-15",
+      "poster": "/xsiecCxd8lkcAluw0wWwbW5CwSv.jpg",
+      "backdrop": "/ewlmL0nxo2lLqBj69upgp2gjHpV.jpg",
+      "seasonCount": 1
+    }
+  ],
+  "bundles": [
+    {
+      "id": "spider-man-mcu",
+      "collectionID": 531241,
+      "autoCollection": true,
+      "orders": [
+        {
+          "id": "release",
+          "explanation": "Follow Peter Parker’s solo adventures in release order.",
+          "entries": [
+            {
+              "title": "tmdb:mv:315635"
+            },
+            {
+              "title": "tmdb:mv:429617"
+            },
+            {
+              "title": "tmdb:mv:634649"
+            },
+            {
+              "title": "tmdb:tv:74682",
+              "optionalReason": "Get to know Frank Castle before Brand New Day.",
+              "seasonNote": "Season 1 introduces Frank and his approach to vigilante justice."
+            },
+            {
+              "title": "tmdb:mv:969681"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "star-wars-skywalker"
+    },
+    {
+      "id": "avengers-infinity-saga"
+    },
+    {
+      "id": "alien-saga"
+    },
+    {
+      "id": "planet-of-the-apes-caesar"
+    },
+    {
+      "id": "toy-story",
+      "name": "Toy Story Collection",
+      "category": "movies",
+      "synopsis": "Follow Woody, Buzz and the toys from Andy’s room to Bonnie’s latest adventure.",
+      "orders": [
+        {
+          "id": "release",
+          "explanation": "Watch the five feature films in release order.",
+          "entries": [
+            {
+              "title": "tmdb:mv:862"
+            },
+            {
+              "title": "tmdb:mv:863"
+            },
+            {
+              "title": "tmdb:mv:10193"
+            },
+            {
+              "title": "tmdb:mv:301528"
+            },
+            {
+              "title": "tmdb:mv:1084244"
+            }
+          ]
+        }
+      ],
+      "collectionID": 10194,
+      "autoCollection": true,
+      "cover": "/qjTqY5coNiz6sVtPng40IzltsoN.jpg"
+    },
+    {
+      "id": "avatar-pandora",
+      "name": "Avatar Collection",
+      "category": "movies",
+      "synopsis": "Follow Jake, Neytiri and their family through the changing world of Pandora.",
+      "orders": [
+        {
+          "id": "release",
+          "explanation": "Start with the original film and follow the Sully family through each sequel.",
+          "entries": [
+            {
+              "title": "tmdb:mv:19995"
+            },
+            {
+              "title": "tmdb:mv:76600"
+            },
+            {
+              "title": "tmdb:mv:83533"
+            }
+          ]
+        }
+      ],
+      "collectionID": 87096,
+      "autoCollection": true,
+      "cover": "/u8DU5fkLoM5tTRukzPC31oGPxaQ.jpg"
+    },
+    {
+      "id": "dutton-family",
+      "name": "The Dutton Family",
+      "category": "shows",
+      "synopsis": "Follow five chapters of the Dutton family saga across generations.",
+      "orders": [
+        {
+          "id": "release",
+          "explanation": "Meet the modern Duttons first, then watch the origin stories and present-day spin-offs in premiere order.",
+          "entries": [
+            {
+              "title": "tmdb:tv:73586",
+              "seasonNote": "Start with season 1."
+            },
+            {
+              "title": "tmdb:tv:118357"
+            },
+            {
+              "title": "tmdb:tv:157744"
+            },
+            {
+              "title": "tmdb:tv:290856"
+            },
+            {
+              "title": "tmdb:tv:299167"
+            }
+          ]
+        },
+        {
+          "id": "chronological",
+          "explanation": "Follow the founding generations before the modern ranch and its spin-offs.",
+          "entries": [
+            {
+              "title": "tmdb:tv:118357"
+            },
+            {
+              "title": "tmdb:tv:157744"
+            },
+            {
+              "title": "tmdb:tv:73586"
+            },
+            {
+              "title": "tmdb:tv:290856"
+            },
+            {
+              "title": "tmdb:tv:299167"
+            }
+          ]
+        }
+      ],
+      "cover": "/ynSOcgDLZfdLCZfRSYZGiTgYJVo.jpg"
+    },
+    {
+      "id": "walking-dead-universe",
+      "name": "The Walking Dead Universe",
+      "category": "shows",
+      "synopsis": "Start with Rick’s story and follow the survivors into their spin-offs.",
+      "orders": [
+        {
+          "id": "release",
+          "explanation": "Watch each series in the order it premiered. The anthology is optional.",
+          "entries": [
+            {
+              "title": "tmdb:tv:1402",
+              "seasonNote": "Finish the main series before The Ones Who Live."
+            },
+            {
+              "title": "tmdb:tv:62286"
+            },
+            {
+              "title": "tmdb:tv:94305"
+            },
+            {
+              "title": "tmdb:tv:136248",
+              "optionalReason": "An anthology of standalone stories from the same world."
+            },
+            {
+              "title": "tmdb:tv:194583"
+            },
+            {
+              "title": "tmdb:tv:211684"
+            },
+            {
+              "title": "tmdb:tv:206586"
+            }
+          ]
+        }
+      ],
+      "cover": "/rAOjnEFTuNysY7bot8zonhImGMh.jpg"
+    },
+    {
+      "id": "star-trek-pike",
+      "name": "Star Trek: Pike to Kirk",
+      "category": "shows",
+      "synopsis": "Follow the Enterprise from Captain Pike’s era into Captain Kirk’s first five-year mission.",
+      "orders": [
+        {
+          "id": "chronological",
+          "explanation": "Use Discovery for optional background on Pike, then follow his Enterprise into Kirk’s era.",
+          "entries": [
+            {
+              "title": "tmdb:tv:67198",
+              "optionalReason": "Season 2 introduces Pike, Number One and Spock before Strange New Worlds.",
+              "seasonNote": "Season 2 is the relevant chapter."
+            },
+            {
+              "title": "tmdb:tv:103516"
+            },
+            {
+              "title": "tmdb:tv:253"
+            }
+          ]
+        }
+      ],
+      "cover": "/fZJs6xgU9dqIg9phIXjZAZOInzy.jpg"
+    },
+    {
+      "id": "star-wars-rebellion",
+      "name": "Star Wars: Rise of the Rebellion",
+      "category": "mixed",
+      "synopsis": "Follow Cassian Andor from the formation of the Rebellion to its first great victory.",
+      "orders": [
+        {
+          "id": "chronological",
+          "explanation": "Watch both seasons of Andor, then follow the films into the original trilogy.",
+          "entries": [
+            {
+              "title": "tmdb:tv:83867",
+              "seasonNote": "Seasons 1 and 2 lead into Rogue One."
+            },
+            {
+              "title": "tmdb:mv:330459"
+            },
+            {
+              "title": "tmdb:mv:11"
+            }
+          ]
+        }
+      ],
+      "guideIDs": [
+        330459,
+        11
+      ],
+      "cover": "/ajztm40qDPqMONaSJhQ2PaNe2Xd.jpg"
+    },
+    {
+      "id": "star-wars-mandalorian",
+      "name": "The Mandalorian and Grogu",
+      "category": "mixed",
+      "synopsis": "Follow Din Djarin and Grogu from their first meeting through their film adventure.",
+      "orders": [
+        {
+          "id": "chronological",
+          "explanation": "Start with The Mandalorian. Use the season notes to place the optional crossover, then watch the film.",
+          "entries": [
+            {
+              "title": "tmdb:tv:82856",
+              "seasonNote": "Watch seasons 1–3. The Book of Boba Fett crossover belongs between seasons 2 and 3."
+            },
+            {
+              "title": "tmdb:tv:115036",
+              "optionalReason": "See how the events between seasons 2 and 3 affect Din and Grogu.",
+              "seasonNote": "Episodes 5–7 connect seasons 2 and 3 of The Mandalorian."
+            },
+            {
+              "title": "tmdb:tv:114461",
+              "optionalReason": "Explore a parallel New Republic story and the threat of Thrawn.",
+              "seasonNote": "Season 1 is optional New Republic context."
+            },
+            {
+              "title": "tmdb:mv:1228710"
+            }
+          ]
+        }
+      ],
+      "cover": "/ysLlsAxwgNSxBWHCgTKJrmjxpRQ.jpg"
+    },
+    {
+      "id": "breaking-bad-universe",
+      "name": "The Breaking Bad Universe",
+      "category": "mixed",
+      "synopsis": "See where Walter, Jesse and Saul’s stories intersect.",
+      "orders": [
+        {
+          "id": "essentials",
+          "explanation": "Meet Walter and Jesse first, then finish Jesse’s story before exploring Saul’s past and its aftermath.",
+          "entries": [
+            {
+              "title": "tmdb:tv:1396",
+              "seasonNote": "Watch seasons 1–5 before El Camino."
+            },
+            {
+              "title": "tmdb:mv:559969"
+            },
+            {
+              "title": "tmdb:tv:60059",
+              "seasonNote": "Save season 6 and its epilogue until after Breaking Bad."
+            }
+          ]
+        }
+      ],
+      "cover": "/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg"
+    },
+    {
+      "id": "road-to-doomsday",
+      "name": "Road to Avengers: Doomsday",
+      "category": "mixed",
+      "synopsis": "Catch up with the Avengers and get optional multiverse context before Doomsday.",
+      "orders": [
+        {
+          "id": "full-guide",
+          "explanation": "The numbered films form the main route. Loki adds optional context about the TVA and branching timelines.",
+          "entries": [
+            {
+              "title": "tmdb:mv:299536"
+            },
+            {
+              "title": "tmdb:mv:299534"
+            },
+            {
+              "title": "tmdb:tv:84958",
+              "optionalReason": "Meet the TVA and see how variants and branching timelines shape later Marvel stories.",
+              "seasonNote": "Season 1 introduces the TVA. Season 2 continues its story."
+            },
+            {
+              "title": "tmdb:mv:1003596"
+            }
+          ]
+        },
+        {
+          "id": "essentials",
+          "explanation": "Watch the main Avengers films in sequence, then return for Doomsday when it is available.",
+          "entries": [
+            {
+              "title": "tmdb:mv:299536"
+            },
+            {
+              "title": "tmdb:mv:299534"
+            },
+            {
+              "title": "tmdb:mv:1003596"
+            }
+          ]
+        }
+      ],
+      "guideIDs": [
+        299536,
+        299534,
+        1003596,
+        1003598
+      ],
+      "cover": "/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg"
+    }
+  ]
+}
